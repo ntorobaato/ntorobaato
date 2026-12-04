@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Akhand Sharma — Backend engineer, .NET, security-focused">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="60%" stop-color="#121d31"/>
+      <stop offset="100%" stop-color="#16233a"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <path d="M0 70 H1200 M0 140 H1200 M0 210 H1200"/>
+  </g>
+
+  <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+    <text x="72" y="116" font-size="52" font-weight="700" fill="#e8eef7" letter-spacing="-0.5">Akhand Sharma</text>
+    <text x="72" y="158" font-size="21" font-weight="400" fill="#94a3b8">Backend engineer &#183; .NET &#183; security-focused</text>
+    <rect x="72" y="182" width="64" height="3" rx="1.5" fill="url(#rule)"/>
+    <text x="72" y="222" font-size="15" font-weight="400" fill="#64748b" letter-spacing="0.3">Authorization &#183; Clean Architecture &#183; CI/CD</text>
+  </g>
+
+  <g transform="translate(828,36)">
+    <rect x="-34" y="78" width="188" height="140" rx="12" fill="#2dd4bf" opacity="0.06" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 4"/>
+
+    <g stroke="#334155" stroke-width="1.6" fill="none">
+      <path d="M150 34 L230 92"/>
+      <path d="M230 92 L198 158"/>
+      <path d="M230 92 L268 158"/>
+    </g>
+    <g stroke="#2dd4bf" stroke-width="1.8" fill="none" opacity="0.9">
+      <path d="M150 34 L60 92"/>
+      <path d="M60 92 L22 158"/>
+      <path d="M60 92 L98 158"/>
+    </g>
+
+    <circle cx="150" cy="34" r="9" fill="#0b1220" stroke="#64748b" stroke-width="2"/>
+
+    <circle cx="230" cy="92" r="7" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+    <circle cx="198" cy="158" r="6" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+    <circle cx="268" cy="158" r="6" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+
+    <circle cx="60" cy="92" r="7" fill="#0b1220" stroke="#2dd4bf" stroke-width="2"/>
+    <circle cx="22" cy="158" r="6" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+    <circle cx="98" cy="158" r="6" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+
+    <text x="60" y="206" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#2dd4bf" opacity="0.85">visible slice</text>
+  </g>
+</svg>
