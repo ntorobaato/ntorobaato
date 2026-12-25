@@ -52,7 +52,6 @@ This is the problem I spend most of my time on: making the second question struc
 **Architecture**
 
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-334155?style=flat-square)
-![DDD](https://img.shields.io/badge/DDD-334155?style=flat-square)
 ![CQRS](https://img.shields.io/badge/CQRS-334155?style=flat-square)
 
 **Delivery &amp; platform**
@@ -82,7 +81,7 @@ This is the problem I spend most of my time on: making the second question struc
 
 ### On the short repo list
 
-Most of what I've built over the past two years is client work for government programmes. It lives in private repositories and it stays there — the graph above is real, but the code isn't mine to publish.
+Most of what I've built since March 2025 is client work for government programmes. It lives in private repositories and it stays there — the graph above is real, but the code isn't mine to publish.
 
 What I can publish, I'm building separately: small, finished projects that demonstrate the same patterns without carrying anything that isn't mine.
 
