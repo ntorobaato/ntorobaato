@@ -67,6 +67,10 @@ This is the problem I spend most of my time on: making the second question struc
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
+**AI tools**
+
+Claude Code for writing and reviewing C# code, Graphify for mapping large codebases
+
 ---
 
 ### Contribution graph
